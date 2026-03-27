@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Produtos</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #111;
+      color: #fff;
+      padding: 20px;
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 5px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    button {
+      cursor: pointer;
+      background: #00ff88;
+    }
+
+    .delete {
+      background: red;
+      color: white;
+    }
+
+    li {
+      margin: 10px 0;
+      background: #222;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .busca {
+      width: 300px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🛒 Produtos</h1>
+
+  <!-- 🔎 BARRA DE PESQUISA -->
+  <h2>🔎 Buscar Produto</h2>
+  <input 
+    id="busca" 
+    class="busca"
+    placeholder="Digite o nome do produto..." 
+    oninput="filtrarProdutos()"
+  >
+
+  <ul id="lista"></ul>
+
+  <h2>➕ Criar Produto</h2>
+  <input id="nome" placeholder="Nome do produto">
+  <input id="preco" placeholder="Preço">
+  <button onclick="criarProduto()">Criar</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
